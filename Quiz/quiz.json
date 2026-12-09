@@ -1,0 +1,40 @@
+{
+    "Questions": [
+    {
+        "Question_no": 1,
+        "Question" : "What is the capital of France? ",
+        "ans": "Paris",
+        "options": {"a": "Paris", "b": "London", "c": "Rome"}
+    },
+    {
+        "Question_no": 2,
+        "Question" : "Which is the largest planet in our solar system? ",
+        "ans": "Jupiter",
+        "options": {"a": "Mars", "b": "Venus", "c": "Jupiter"}
+    },
+    {
+        "Question_no": 3,
+        "Question": "Which is the largest hot desert in the world? ",
+        "ans": "Sahara",
+        "options": {"a": "Sahara", "b": "Thar", "c": "Atacama"}
+    },
+    {
+        "Question_no": 4,
+        "Question": "How many planets are there in our solar system? ",
+        "ans": 8,
+        "options": {"a": 1, "b": 5, "c": 8}
+    },
+    {
+        "Question_no": 5,
+        "Question": "Which is the largest country? ",
+        "ans": "Russia",
+        "options": {"a": "India", "b": "USA", "c": "Russia", "d": "China"}
+    },
+    {
+        "Question_no": 6,
+        "Question": "Which country has the longest written constitution? ",
+        "ans": "India",
+        "options": {"a": "India", "b": "Belgium", "c": "UK", "d": "Brazil   "}
+    }
+    ]
+}
